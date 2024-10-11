@@ -23,6 +23,7 @@
 #include "xenia/hid/keyboard/hookables/DeadRising.h"
 #include "xenia/hid/keyboard/hookables/Farcry.h"
 #include "xenia/hid/keyboard/hookables/GearsOfWars.h"
+#include "xenia/hid/keyboard/hookables/JustCause.h"
 #include "xenia/hid/keyboard/hookables/RDR.h"
 #include "xenia/hid/keyboard/hookables/SaintsRow.h"
 #include "xenia/hid/keyboard/hookables/SourceEngine.h"
@@ -577,6 +578,7 @@ KeyboardInputDriver::KeyboardInputDriver(xe::ui::Window* window,
   hookable_games_.push_back(std::move(std::make_unique<SourceEngine>()));
   hookable_games_.push_back(std::move(std::make_unique<Crackdown2Game>()));
   hookable_games_.push_back(std::move(std::make_unique<SaintsRowGame>()));
+  hookable_games_.push_back(std::move(std::make_unique<JustCauseGame>()));
   hookable_games_.push_back(
       std::move(std::make_unique<RedDeadRedemptionGame>()));
   hookable_games_.push_back(std::move(std::make_unique<FarCryGame>()));
