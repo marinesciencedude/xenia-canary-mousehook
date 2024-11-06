@@ -25,7 +25,8 @@
 #include "xenia/hid/keyboard/hookables/GearsOfWars.h"
 #include "xenia/hid/keyboard/hookables/JustCause.h"
 #include "xenia/hid/keyboard/hookables/RDR.h"
-#include "xenia/hid/keyboard/hookables/SaintsRow.h"
+#include "xenia/hid/keyboard/hookables/SaintsRow1.h"
+#include "xenia/hid/keyboard/hookables/SaintsRow2.h"
 #include "xenia/hid/keyboard/hookables/SourceEngine.h"
 #include "xenia/hid/keyboard/hookables/goldeneye.h"
 #include "xenia/hid/keyboard/hookables/halo3.h"
@@ -577,7 +578,8 @@ KeyboardInputDriver::KeyboardInputDriver(xe::ui::Window* window,
   hookable_games_.push_back(std::move(std::make_unique<Halo3Game>()));
   hookable_games_.push_back(std::move(std::make_unique<SourceEngine>()));
   hookable_games_.push_back(std::move(std::make_unique<Crackdown2Game>()));
-  hookable_games_.push_back(std::move(std::make_unique<SaintsRowGame>()));
+  hookable_games_.push_back(std::move(std::make_unique<SaintsRow2Game>()));
+  hookable_games_.push_back(std::move(std::make_unique<SaintsRow1Game>()));
   hookable_games_.push_back(std::move(std::make_unique<JustCauseGame>()));
   hookable_games_.push_back(
       std::move(std::make_unique<RedDeadRedemptionGame>()));
