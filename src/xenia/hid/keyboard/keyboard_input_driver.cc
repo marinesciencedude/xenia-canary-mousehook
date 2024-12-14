@@ -25,6 +25,7 @@
 #include "xenia/hid/keyboard/hookables/GearsOfWars.h"
 #include "xenia/hid/keyboard/hookables/JustCause.h"
 #include "xenia/hid/keyboard/hookables/Minecraft.h"
+#include "xenia/hid/keyboard/hookables/PerfectDarkZero.h"
 #include "xenia/hid/keyboard/hookables/RDR.h"
 #include "xenia/hid/keyboard/hookables/SaintsRow1.h"
 #include "xenia/hid/keyboard/hookables/SaintsRow2.h"
@@ -604,6 +605,7 @@ KeyboardInputDriver::KeyboardInputDriver(xe::ui::Window* window,
   hookable_games_.push_back(std::move(std::make_unique<GearsOfWarsGame>()));
   hookable_games_.push_back(std::move(std::make_unique<DeadRisingGame>()));
   hookable_games_.push_back(std::move(std::make_unique<CallOfDutyGame>()));
+  hookable_games_.push_back(std::move(std::make_unique<PerfectDarkZeroGame>()));
   hookable_games_.push_back(std::move(std::make_unique<MinecraftGame>()));
 
   auto path = std::filesystem::current_path() / "bindings.ini";
