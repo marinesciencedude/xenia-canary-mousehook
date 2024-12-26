@@ -103,7 +103,7 @@ DEFINE_string(apu, "any", "Audio system. Use: " APU_OPTIONS, "APU");
 // default. Other values are kept.
 UPDATE_from_string(apu, 2026, 11, 12, 12, "alsa");
 DEFINE_string(gpu, "any", "Graphics system. Use: " GPU_OPTIONS, "GPU");
-DEFINE_string(hid, "any", "Input system. Use: " HID_OPTIONS, "HID");
+DEFINE_string(hid, "keyboard", "Input system. Use: " HID_OPTIONS, "HID");
 
 DEFINE_path(
     storage_root, "",
