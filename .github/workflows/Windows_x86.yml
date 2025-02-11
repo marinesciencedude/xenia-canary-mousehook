@@ -82,12 +82,12 @@ jobs:
       - name: Prepare artifacts
         id: prepare_artifacts
         run: |-
-          if ((Get-Item "build\bin\Windows\Release\xenia_canary_netplay.exe").Length -le 100000) {
+          if ((Get-Item "build\bin\Windows\Release\xenia_canary_mousehook_netplay.exe").Length -le 100000) {
             echo "::error:: Executable is too small."
             exit 1
           }
-          $path="xenia_canary_netplay_windows.zip"
-          7z a $path .\build\bin\Windows\Release\xenia_canary_netplay.exe LICENSE bindings.ini -mx9 -bb3
+          $path="xenia_canary_mousehook_netplay_windows.zip"
+          7z a $path .\build\bin\Windows\Release\xenia_canary_mousehook_netplay.exe LICENSE bindings.ini -mx9 -bb3
           if ((Get-Item "$path").Length -le 100000) {
             echo "::error:: Archive is too small."
             exit 1
