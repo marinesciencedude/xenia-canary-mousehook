@@ -186,6 +186,11 @@ void Halo3Game::WeaponSwitchHandler(uint32_t user_index,
                                     X_INPUT_STATE* out_state, int weapon,
                                     uint16_t buttons) {}
 
+void Halo3Game::MidHookInit() {
+  if (midhook_status == HOOKED) {
+    return;
+  }
+}
 }  // namespace keyboard
 }  // namespace hid
 }  // namespace xe
