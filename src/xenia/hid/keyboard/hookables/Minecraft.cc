@@ -326,6 +326,11 @@ void MinecraftGame::WeaponSwitchHandler(uint32_t user_index,
   }
 }
 
+void MinecraftGame::MidHookInit() {
+  if (midhook_status == HOOKED) {
+    return;
+  }
+}
 }  // namespace keyboard
 }  // namespace hid
 }  // namespace xe
